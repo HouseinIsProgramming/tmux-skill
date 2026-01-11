@@ -1,0 +1,9 @@
+{
+  "name": "tmux-windows",
+  "description": "Run long-running commands in tmux windows instead of blocking the terminal. Includes skill for automatic detection and /tmux-output command for monitoring.",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "repository": "https://github.com/yourusername/tmux-windows-plugin",
+  "license": "MIT",
+  "keywords": ["tmux", "terminal", "dev-server", "background", "processes"]
+}
